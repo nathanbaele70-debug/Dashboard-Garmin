@@ -191,3 +191,4 @@ fig.update_yaxes(title_text="VO2 Max", row=3, col=1)
 
 fig.write_html("index.html", include_plotlyjs="cdn")
 print("Dashboard généré avec succès !")
+
