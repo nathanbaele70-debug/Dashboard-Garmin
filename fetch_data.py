@@ -344,4 +344,3 @@ fig.update_yaxes(title_text="Sorties", row=6, col=1)
 
 fig.write_html("index.html", include_plotlyjs="cdn")
 print("Dashboard complet généré avec succès !")
-
