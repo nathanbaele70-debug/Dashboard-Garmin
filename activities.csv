@@ -1,47 +1,250 @@
-date,nom,distance_km,duree_min,allure_min_km,fc_moy,denivele_d_plus
-2026-08-07,Sint-Lambrechts-Woluwe Course à pied,8.02,43.9,5.47,147.0,47.07000000029802
-2026-08-09,Sint-Lambrechts-Woluwe Course à pied,5.38,35.6,6.63,133.0,19.319999992847443
-2026-08-10,Beersel Course à pied,0.85,36.6,43.3,108.0,152.31999999284744
-2026-08-11,Brussels Course à pied,8.64,49.2,5.69,150.0,86.75999999046326
-2026-08-14,Sint-Lambrechts-Woluwe - Fractionné mixte,6.94,36.7,5.28,162.0,31.819999992847443
-2026-08-15,Sint-Lambrechts-Woluwe - Sortie longue spécifique,15.5,100.2,6.47,145.0,79.51999998092651
-2026-08-19,Sint-Lambrechts-Woluwe - Fractionné mixte,10.03,51.7,5.15,160.0,105.02999999932945
-2026-08-21,Sint-Lambrechts-Woluwe - Z2 puis Z3 long,13.15,82.9,6.31,135.0,48.479999989271164
-2026-08-25,Brussels Course à pied,7.14,43.5,6.09,144.0,70.75
-2026-08-27,Brussels - Tempo,8.77,45.9,5.24,161.0,77.07000000029802
-2026-09-02,Brussels Course à pied,7.1,45.3,6.38,141.0,65.33000001311302
-2026-09-05,Sint-Lambrechts-Woluwe - Anaérobique,7.75,42.3,5.46,154.0,31.759999990463257
-2026-09-06,Sint-Lambrechts-Woluwe - Base,5.51,31.7,5.74,145.0,20.029999999329448
-2026-09-08,Brussels - Allure 21 km,8.63,44.5,5.15,157.0,75.30000001192093
-2026-09-10,Sint-Lambrechts-Woluwe - Sprint,8.01,44.2,5.52,147.0,30.910000026226044
-2026-09-13,Tower Hamlets Course à pied,5.28,40.0,7.57,121.0,22.37000000476837
-2026-09-15,Brussels Course à pied,7.01,41.3,5.88,147.0,63.56999999284744
-2026-09-17,Sint-Lambrechts-Woluwe Course à pied,1.29,7.1,5.51,135.0,6.370000004768372
-2026-09-17,Sint-Lambrechts-Woluwe Course à pied,2.77,16.4,5.92,142.0,16.30000001192093
-2026-09-17,Sint-Lambrechts-Woluwe Course à pied,5.94,38.1,6.41,144.0,29.180000007152557
-2026-09-20,Nieuwpoort - Long Course Weekend Belgium (The Nieuwpoort Half M,21.11,100.9,4.78,174.0,70.31000000238419
-2026-09-27,Sint-Lambrechts-Woluwe Course à pied,5.31,33.9,6.38,125.0,20.430000007152557
-2026-09-29,Sint-Lambrechts-Woluwe Course à pied,7.0,45.2,6.45,134.0,34.059999998658895
-2026-10-01,Sint-Lambrechts-Woluwe Course à pied,9.85,60.5,6.14,142.0,61.70999997854233
-2026-10-04,Sint-Lambrechts-Woluwe - Base,15.02,86.9,5.79,142.0,115.5
-2026-10-06,Brussels Course à pied,8.52,47.1,5.53,149.0,72.2800000011921
-2026-10-08,Sint-Lambrechts-Woluwe Course à pied,11.74,69.3,5.91,140.0,117.56000000238419
-2026-10-11,Sint-Lambrechts-Woluwe - Base,10.72,59.9,5.59,144.0,45.639999985694885
-2026-10-13,Brussels Course à pied,7.02,44.0,6.26,143.0,61.349999994039536
-2026-10-15,Sint-Lambrechts-Woluwe Course à pied,3.04,19.9,6.53,134.0,16.519999980926514
-2026-10-15,Sint-Lambrechts-Woluwe Course à pied,0.84,5.7,6.74,126.0,1.0700000002980232
-2026-10-15,Sint-Lambrechts-Woluwe Course à pied,1.6,6.0,3.76,143.0,1.0199999995529652
-2026-10-18,Sint-Lambrechts-Woluwe - Base,11.51,62.4,5.42,148.0,49.610000014305115
-2026-10-20,Brussels Course à pied,5.94,34.8,5.86,140.0,65.75999999046326
-2026-10-24,Sint-Lambrechts-Woluwe - Sprint,9.12,51.0,5.6,142.0,74.81999999284744
-2026-10-27,Brussels - Tempo,7.26,36.5,5.02,159.0,69.87999999523163
-2026-10-29,Sint-Lambrechts-Woluwe Course à pied,4.59,30.3,6.6,166.0,1.5699999928474426
-2026-10-29,Sint-Lambrechts-Woluwe Course à pied,3.02,19.7,6.51,140.0,18.070000000298023
-2026-10-30,Sint-Lambrechts-Woluwe Course à pied,5.05,32.0,6.33,131.0,17.200000002980232
-2026-11-03,Brussels Course à pied,7.09,44.8,6.32,136.0,68.87999999523163
-2026-11-05,Sint-Lambrechts-Woluwe - Seuil,10.84,55.7,5.14,155.0,41.12999999523163
-2026-11-23,Sint-Lambrechts-Woluwe Course à pied,5.5,31.2,5.68,143.0,30.740000009536743
-2026-11-26,Sint-Lambrechts-Woluwe Course à pied,2.96,19.4,6.55,135.0,22.360000014305115
-2026-11-26,Sint-Lambrechts-Woluwe Course à pied,4.09,38.5,9.4,127.0,10.759999990463257
-2026-11-29,Sint-Lambrechts-Woluwe - Base,5.31,33.6,6.33,135.0,20.17000000178814
-2026-12-01,Brussels - VO2 max,8.76,45.2,5.16,153.0,76.2800000011921
+date,name,distance_km,duration_min,avg_hr,vo2max
+2025-02-25,Brussels - Base,7.72,43.6,150.0,52.0
+2025-02-27,Sint-Lambrechts-Woluwe - Base,4.92,28.5,141.0,52.0
+2025-02-28,Sint-Lambrechts-Woluwe - Seuil,6.44,33.6,158.0,52.0
+2025-03-04,Brussels - Seuil,6.17,32.7,157.0,52.0
+2025-03-07,Sint-Lambrechts-Woluwe - Base,6.0,34.7,148.0,52.0
+2025-03-09,Sint-Lambrechts-Woluwe - Sprint,10.01,56.2,152.0,52.0
+2025-03-12,Brussels Course à pied,6.92,38.5,144.0,52.0
+2025-03-14,Sint-Lambrechts-Woluwe - Seuil,8.96,47.1,156.0,52.0
+2025-03-16,Sint-Lambrechts-Woluwe - Base,7.1,40.0,147.0,52.0
+2025-03-17,Sint-Lambrechts-Woluwe Course à pied,4.5,28.6,131.0,52.0
+2025-03-21,Sint-Lambrechts-Woluwe - Base,6.61,37.5,147.0,52.0
+2025-03-23,Sint-Lambrechts-Woluwe - Base,7.17,40.0,148.0,52.0
+2025-03-24,Sint-Lambrechts-Woluwe Course à pied,4.08,25.3,137.0,52.0
+2025-03-25,Brussels Course à pied,6.37,34.7,156.0,52.0
+2025-03-28,Sint-Lambrechts-Woluwe - Base,6.77,38.3,151.0,52.0
+2025-03-29,Sint-Lambrechts-Woluwe - Base,6.73,37.6,148.0,53.0
+2025-04-01,Brussels - VO2 max,7.99,42.0,154.0,53.0
+2025-04-03,Sint-Lambrechts-Woluwe - Base,7.28,40.3,149.0,53.0
+2025-04-08,Brussels - Base,7.19,38.3,161.0,52.0
+2025-04-19,Sint-Lambrechts-Woluwe - Base,3.61,22.1,138.0,52.0
+2025-04-21,Sint-Lambrechts-Woluwe Course à pied,4.0,23.6,142.0,52.0
+2025-04-22,Brussels - Base,7.08,40.0,157.0,52.0
+2025-04-24,Sint-Lambrechts-Woluwe - Base,5.72,35.9,163.0,52.0
+2025-04-26,Sint-Lambrechts-Woluwe Course à pied,8.6,52.1,145.0,52.0
+2025-04-29,Sint-Lambrechts-Woluwe - Tempo,8.67,44.9,154.0,52.0
+2025-05-01,Sint-Lambrechts-Woluwe - Récupération,4.8,32.3,133.0,52.0
+2025-05-03,Sint-Lambrechts-Woluwe - Base,6.83,38.9,151.0,52.0
+2025-05-04,Sint-Lambrechts-Woluwe - intervalles 45/15,4.09,22.2,155.0,52.0
+2025-05-06,Brussels - Base,6.43,37.0,151.0,52.0
+2025-05-06,Brussels Course à pied,2.27,12.9,150.0,52.0
+2025-05-09,Sint-Lambrechts-Woluwe Course à pied,7.07,42.0,141.0,52.0
+2025-05-11,Sint-Lambrechts-Woluwe Course à pied,14.76,73.8,175.0,52.0
+2025-05-11,Sint-Lambrechts-Woluwe Course à pied,1.08,6.6,141.0,52.0
+2025-05-13,Brussels - Base,8.85,53.5,147.0,52.0
+2025-05-15,Sint-Lambrechts-Woluwe Course à pied,4.31,27.2,131.0,52.0
+2025-05-17,Course à pied sur tapis roulant,0.64,10.0,124.0,
+2025-05-19,Assesse Course à pied,5.0,26.9,149.0,52.0
+2025-05-22,Sint-Lambrechts-Woluwe - Récupération,7.01,41.5,131.0,52.0
+2025-05-25,Brussels - Bryssel 20K (20 km de Bruxelles),20.08,100.3,172.0,53.0
+2025-05-27,Brussels - Base,7.29,44.5,141.0,53.0
+2025-05-30,Sint-Lambrechts-Woluwe - Base,6.0,34.2,149.0,53.0
+2025-06-01,Sint-Lambrechts-Woluwe - Base,6.5,37.9,143.0,53.0
+2025-06-03,Brussels Course à pied,10.0,56.9,151.0,53.0
+2025-06-06,Sint-Lambrechts-Woluwe Course à pied,6.61,38.0,141.0,53.0
+2025-06-07,Sint-Lambrechts-Woluwe - Seuil,5.96,30.9,150.0,53.0
+2025-06-10,Sint-Lambrechts-Woluwe Course à pied,6.7,39.2,145.0,53.0
+2025-06-11,Brussels Course à pied,8.61,44.9,153.0,53.0
+2025-06-13,Sint-Lambrechts-Woluwe - Sprint,7.12,40.0,153.0,53.0
+2025-06-17,Brussels - Seuil,9.14,49.5,154.0,53.0
+2025-07-01,Brussels - Base,4.9,28.8,156.0,52.0
+2025-07-03,Sint-Lambrechts-Woluwe - Base,6.79,38.1,141.0,52.0
+2025-07-04,Sint-Lambrechts-Woluwe - Récupération,3.48,21.6,133.0,52.0
+2025-07-08,Brussels - Tempo,6.25,34.8,151.0,52.0
+2025-07-11,Sint-Lambrechts-Woluwe Course à pied,3.01,18.9,132.0,52.0
+2025-07-15,Brussels Course à pied,8.73,47.6,143.0,53.0
+2025-07-20,Tervuren - Longue course,8.5,55.1,137.0,53.0
+2025-07-22,Brussels - Base,6.0,35.8,135.0,53.0
+2025-07-25,Sint-Lambrechts-Woluwe Course à pied,6.63,39.0,142.0,53.0
+2025-07-31,Sint-Lambrechts-Woluwe Course à pied,3.93,25.0,132.0,53.0
+2025-08-05,Brussels - Base,7.0,41.8,143.0,53.0
+2025-08-09,Tervuren Trail,14.89,93.4,150.0,52.0
+2025-08-12,Brussels - Seuil,6.71,36.6,159.0,52.0
+2025-08-14,Sint-Lambrechts-Woluwe - Base,6.0,35.1,147.0,52.0
+2025-08-17,Sint-Lambrechts-Woluwe - Base,8.33,48.4,146.0,52.0
+2025-08-19,Sint-Lambrechts-Woluwe - Tempo,7.33,39.2,158.0,52.0
+2025-08-23,Villers-la-Ville Trail,20.85,147.8,145.0,52.0
+2025-08-24,Sint-Lambrechts-Woluwe Course à pied,4.26,26.6,133.0,52.0
+2025-08-26,Brussels Course à pied,7.24,39.3,151.0,52.0
+2025-08-28,Sint-Lambrechts-Woluwe - Récupération,3.56,22.6,134.0,52.0
+2025-08-29,Sint-Lambrechts-Woluwe - Tempo,8.51,43.2,155.0,53.0
+2025-08-30,Sint-Lambrechts-Woluwe - Base,6.47,37.0,141.0,53.0
+2025-09-04,Brussels Course à pied,8.81,50.7,151.0,53.0
+2025-09-05,Sint-Lambrechts-Woluwe - Base,6.02,33.5,143.0,53.0
+2025-09-07,Somme-Leuze Trail,18.3,127.0,155.0,53.0
+2025-09-10,Sint-Lambrechts-Woluwe Course à pied,3.59,21.2,136.0,53.0
+2025-09-13,Houffalize Trail,26.41,278.8,146.0,53.0
+2025-09-19,Sint-Lambrechts-Woluwe - Base,7.0,40.1,148.0,53.0
+2025-09-21,Sint-Lambrechts-Woluwe - Base,9.62,55.0,145.0,53.0
+2025-09-26,Sint-Lambrechts-Woluwe - Zone 2,6.3,40.6,151.0,53.0
+2025-10-01,Sint-Lambrechts-Woluwe Course à pied,9.01,50.9,155.0,52.0
+2025-10-02,Sint-Lambrechts-Woluwe - Base,5.23,28.4,150.0,52.0
+2025-10-03,Sint-Lambrechts-Woluwe - Base,4.5,25.0,156.0,52.0
+2025-10-05,Sint-Lambrechts-Woluwe - Base,6.53,38.8,142.0,52.0
+2025-10-07,Brussels - Seuil,8.81,48.3,151.0,52.0
+2025-10-09,Sint-Lambrechts-Woluwe - Zone 2,7.18,48.8,134.0,52.0
+2025-10-10,Sint-Lambrechts-Woluwe Course à pied,4.04,22.5,156.0,52.0
+2025-10-11,Sint-Lambrechts-Woluwe Course à pied,6.54,35.4,147.0,53.0
+2025-10-15,Sint-Lambrechts-Woluwe - Zone 2,6.68,45.5,134.0,52.0
+2025-10-27,Konyaalti Course à pied,3.42,21.0,142.0,52.0
+2025-11-02,Sint-Lambrechts-Woluwe - Zone 2,4.68,28.9,133.0,52.0
+2025-11-04,Sint-Lambrechts-Woluwe - Seuil,7.15,38.0,159.0,52.0
+2025-11-06,Sint-Lambrechts-Woluwe - Base,4.92,28.5,140.0,52.0
+2025-11-08,Sint-Lambrechts-Woluwe - Anaérobique,7.35,42.0,146.0,52.0
+2025-11-11,Sint-Lambrechts-Woluwe - Base,4.63,30.1,137.0,52.0
+2025-11-13,Sint-Lambrechts-Woluwe - VMA Courte,7.46,42.6,149.0,52.0
+2025-11-16,Sint-Lambrechts-Woluwe - Base,11.07,64.6,151.0,52.0
+2025-11-18,Sint-Lambrechts-Woluwe - Zone 2,7.18,50.4,136.0,52.0
+2025-11-20,Sint-Lambrechts-Woluwe - VMA Courte,7.51,42.4,152.0,52.0
+2025-11-21,Sint-Lambrechts-Woluwe - Base,4.48,26.1,143.0,52.0
+2025-11-23,Sint-Lambrechts-Woluwe - Sortie longue progressive,13.01,80.5,144.0,52.0
+2025-11-25,Sint-Lambrechts-Woluwe - Zone 2,7.39,50.0,134.0,52.0
+2025-11-26,Sint-Lambrechts-Woluwe Course à pied,7.67,42.5,141.0,52.0
+2025-11-27,Brussels Course à pied,7.11,40.4,151.0,52.0
+2025-11-30,Sint-Lambrechts-Woluwe - Sortie longue progressive,12.01,72.2,141.0,52.0
+2025-12-02,Brussels - Seuil,7.86,41.0,157.0,52.0
+2025-12-04,Sint-Lambrechts-Woluwe - Zone 2,8.07,53.9,133.0,52.0
+2025-12-07,Sint-Lambrechts-Woluwe - Z2 puis Z3 long,13.14,85.1,138.0,52.0
+2025-12-09,Brussels Course à pied,8.54,47.1,150.0,53.0
+2025-12-11,Sint-Lambrechts-Woluwe - VO2 max,7.8,41.6,152.0,53.0
+2025-12-12,Sint-Lambrechts-Woluwe - Base,5.31,30.1,144.0,53.0
+2025-12-14,Sint-Lambrechts-Woluwe - Z2 puis Z3 long,13.33,84.4,138.0,53.0
+2025-12-16,Sint-Lambrechts-Woluwe Course à pied,3.05,18.5,145.0,53.0
+2025-12-18,Sint-Lambrechts-Woluwe - Z2 puis Z3 long,13.4,87.9,135.0,53.0
+2025-12-20,Sint-Pieters-Woluwe - Brussels Corrida (5K),5.1,21.5,176.0,53.0
+2025-12-22,Sint-Lambrechts-Woluwe Course à pied,6.69,37.1,149.0,53.0
+2025-12-25,Sint-Lambrechts-Woluwe Course à pied,10.68,59.7,147.0,53.0
+2025-12-27,Sint-Lambrechts-Woluwe - Tempo,8.59,43.2,155.0,53.0
+2025-12-30,Brussels Course à pied,7.01,38.6,146.0,53.0
+2026-01-04,Sint-Lambrechts-Woluwe Course à pied,6.42,36.5,144.0,53.0
+2026-01-05,Sint-Lambrechts-Woluwe Course à pied,8.33,45.9,152.0,53.0
+2026-01-07,Course à pied,3.42,17.9,150.0,
+2026-01-07,Sint-Lambrechts-Woluwe Course à pied,0.89,4.7,146.0,53.0
+2026-01-09,Sint-Lambrechts-Woluwe - VMA Courte,6.15,31.9,149.0,53.0
+2026-01-11,Sint-Lambrechts-Woluwe - Z2 puis Z3 long,14.33,88.3,151.0,52.0
+2026-01-13,Brussels - VMA courte,7.13,36.9,161.0,53.0
+2026-01-16,Sint-Lambrechts-Woluwe - Zone 2,6.66,38.4,158.0,52.0
+2026-01-18,Sint-Lambrechts-Woluwe - Z2 puis Z3 long,15.21,90.7,150.0,52.0
+2026-01-21,Sint-Lambrechts-Woluwe - VMA Courte,7.04,37.6,156.0,52.0
+2026-01-22,Sint-Lambrechts-Woluwe Course à pied,6.6,33.7,166.0,52.0
+2026-01-25,Sint-Lambrechts-Woluwe - Z2 puis Z3 long,15.02,95.5,137.0,52.0
+2026-01-27,Sint-Lambrechts-Woluwe - VMA courte,7.98,41.0,157.0,52.0
+2026-01-29,Brussels - Z2 puis Z3 long,7.13,40.9,149.0,52.0
+2026-02-01,Sint-Lambrechts-Woluwe - Z2 puis Z3 long,16.06,98.4,137.0,52.0
+2026-02-03,Brussels - Seuil,8.55,44.6,161.0,52.0
+2026-02-05,Sint-Lambrechts-Woluwe - VMA Courte,6.43,34.6,156.0,53.0
+2026-02-08,Sint-Lambrechts-Woluwe - Sortie longue 4km,15.01,90.7,145.0,53.0
+2026-02-10,Sint-Lambrechts-Woluwe Course à pied,14.38,79.3,154.0,53.0
+2026-02-12,Sint-Lambrechts-Woluwe - Seuil 3x,11.35,57.2,158.0,53.0
+2026-02-15,Sint-Lambrechts-Woluwe - Sortie longue 5km,15.38,91.3,143.0,53.0
+2026-02-17,Brussels - VMA longue,8.61,46.3,165.0,53.0
+2026-02-19,Sint-Lambrechts-Woluwe - Seuil 3x,10.01,51.1,160.0,53.0
+2026-02-22,Sint-Lambrechts-Woluwe - Sortie longue 6km,17.3,100.6,144.0,53.0
+2026-03-01,Sint-Lambrechts-Woluwe - Sortie longue 4km,15.02,89.0,142.0,53.0
+2026-03-03,Brussels Course à pied,9.04,47.7,162.0,53.0
+2026-03-05,Brussels Course à pied,9.15,47.0,164.0,52.0
+2026-03-06,Sint-Lambrechts-Woluwe - Base,5.34,28.0,146.0,53.0
+2026-03-08,Sint-Lambrechts-Woluwe Course à pied,20.07,111.6,147.0,53.0
+2026-03-11,St Polten Course à pied,5.7,34.5,136.0,53.0
+2026-03-13,Sint-Lambrechts-Woluwe Course à pied,5.6,34.0,130.0,53.0
+2026-03-15,Sint-Lambrechts-Woluwe Course à pied,20.57,115.3,151.0,53.0
+2026-03-17,Brussels - Seuil 3x15min,8.48,42.8,162.0,53.0
+2026-03-18,Sint-Lambrechts-Woluwe Course à pied,4.96,30.9,124.0,53.0
+2026-03-21,Braine-le-Comte Trail,15.17,84.5,166.0,53.0
+2026-03-24,Sint-Lambrechts-Woluwe Course à pied,10.26,57.3,148.0,53.0
+2026-03-26,Sint-Lambrechts-Woluwe - VMA longue 6x1000m,10.32,52.6,157.0,53.0
+2026-03-29,Oudergem Course à pied,16.15,93.4,146.0,53.0
+2026-03-31,Sint-Lambrechts-Woluwe - Seuil 3x12min,7.27,35.6,158.0,53.0
+2026-03-31,Sint-Lambrechts-Woluwe Course à pied,1.72,10.3,139.0,53.0
+2026-04-05,Sint-Lambrechts-Woluwe - Longue course,7.76,45.7,137.0,53.0
+2026-04-06,Wezembeek-Oppem Course à pied,7.02,43.4,137.0,53.0
+2026-04-06,Sint-Lambrechts-Woluwe Course à pied,7.53,39.2,155.0,53.0
+2026-04-07,Brussels - Base,7.07,36.5,158.0,53.0
+2026-04-12,Sint-Lambrechts-Woluwe Course à pied,17.02,93.9,151.0,53.0
+2026-04-14,Brussels - VO2 max,7.36,37.3,161.0,53.0
+2026-04-17,Sint-Lambrechts-Woluwe - Base,9.61,50.0,153.0,53.0
+2026-04-19,Sint-Lambrechts-Woluwe Course à pied,10.02,49.6,157.0,53.0
+2026-04-21,Brussels - Sprint,7.18,38.5,152.0,53.0
+2026-04-23,Sint-Lambrechts-Woluwe Course à pied,7.01,42.1,136.0,53.0
+2026-04-23,Sint-Pieters-Woluwe Course à pied,1.01,6.2,130.0,53.0
+2026-04-29,Espéraza Course à pied,5.02,31.3,146.0,53.0
+2026-05-04,Sint-Lambrechts-Woluwe Course à pied,8.02,47.5,141.0,53.0
+2026-05-06,Sint-Lambrechts-Woluwe Course à pied,10.02,54.3,153.0,52.0
+2026-05-07,Sint-Lambrechts-Woluwe Course à pied,5.65,40.1,125.0,
+2026-05-11,Wezembeek-Oppem Course à pied,6.76,43.6,132.0,52.0
+2026-05-12,Course à pied sur tapis roulant,5.15,27.1,161.0,
+2026-05-15,Sint-Lambrechts-Woluwe Course à pied,5.91,37.2,136.0,53.0
+2026-05-17,Sint-Lambrechts-Woluwe Course à pied,1.48,8.5,140.0,53.0
+2026-05-17,Sint-Lambrechts-Woluwe Course à pied,14.78,67.9,168.0,52.0
+2026-05-19,Brussels - Base,6.63,37.2,154.0,52.0
+2026-05-21,Sint-Lambrechts-Woluwe Course à pied,5.32,33.2,132.0,52.0
+2026-05-24,Sint-Lambrechts-Woluwe - Base,6.01,32.1,153.0,52.0
+2026-05-26,Sint-Lambrechts-Woluwe Course à pied,5.68,36.3,142.0,52.0
+2026-05-31,Brussels - Brussels 20km (20 km de Bruxelles),20.02,94.6,172.0,52.0
+2026-06-05,Sint-Lambrechts-Woluwe Course à pied,5.13,30.3,133.0,52.0
+2026-06-09,Brussels - Tempo,8.41,45.0,150.0,52.0
+2026-06-12,Sint-Lambrechts-Woluwe Course à pied,7.18,47.0,144.0,
+2026-06-14,Sint-Lambrechts-Woluwe - Course de référence,21.45,123.6,152.0,53.0
+2026-06-16,Sint-Lambrechts-Woluwe Course à pied,6.19,39.5,137.0,53.0
+2026-06-18,Veere Course à pied,5.27,33.8,146.0,53.0
+2026-06-22,Sint-Lambrechts-Woluwe Course à pied,5.02,28.5,147.0,53.0
+2026-06-24,Course à pied sur tapis roulant,7.14,40.0,147.0,
+2026-06-28,Sint-Lambrechts-Woluwe Course à pied,5.57,35.5,131.0,53.0
+2026-06-30,Brussels Course à pied,7.43,40.5,150.0,53.0
+2026-07-02,Sint-Lambrechts-Woluwe Course à pied,5.02,31.6,129.0,53.0
+2026-07-04,Sint-Lambrechts-Woluwe Course à pied,8.02,48.0,144.0,53.0
+2026-07-07,Course à pied sur tapis roulant,5.01,27.9,143.0,
+2026-07-09,Sint-Lambrechts-Woluwe Course à pied,5.32,31.3,136.0,53.0
+2026-07-11,Yvoir Course à pied,2.46,17.3,135.0,53.0
+2026-07-12,Anhée Course à pied,5.94,35.8,153.0,53.0
+2026-07-15,Sint-Lambrechts-Woluwe Course à pied,10.03,51.6,158.0,53.0
+2026-07-22,Calvi Course à pied,4.9,31.1,137.0,53.0
+2026-07-24,Calvi Course à pied,13.03,82.6,151.0,53.0
+2026-08-04,Allure 21 km,5.25,30.1,147.0,
+2026-08-07,Sint-Lambrechts-Woluwe Course à pied,8.02,43.9,147.0,53.0
+2026-08-09,Sint-Lambrechts-Woluwe Course à pied,5.38,35.6,133.0,52.0
+2026-08-10,Beersel Course à pied,0.85,36.6,108.0,
+2026-08-11,Brussels Course à pied,8.64,49.2,150.0,52.0
+2026-08-14,Sint-Lambrechts-Woluwe - Fractionné mixte,6.94,36.7,162.0,52.0
+2026-08-15,Sint-Lambrechts-Woluwe - Sortie longue spécifique,15.5,100.2,145.0,52.0
+2026-08-19,Sint-Lambrechts-Woluwe - Fractionné mixte,10.03,51.7,160.0,52.0
+2026-08-21,Sint-Lambrechts-Woluwe - Z2 puis Z3 long,13.15,82.9,135.0,52.0
+2026-08-25,Brussels Course à pied,7.14,43.5,144.0,52.0
+2026-08-27,Brussels - Tempo,8.77,45.9,161.0,52.0
+2026-09-02,Brussels Course à pied,7.1,45.3,141.0,52.0
+2026-09-05,Sint-Lambrechts-Woluwe - Anaérobique,7.75,42.3,154.0,53.0
+2026-09-06,Sint-Lambrechts-Woluwe - Base,5.51,31.7,145.0,53.0
+2026-09-08,Brussels - Allure 21 km,8.63,44.5,157.0,53.0
+2026-09-10,Sint-Lambrechts-Woluwe - Sprint,8.01,44.2,147.0,53.0
+2026-09-13,Tower Hamlets Course à pied,5.28,40.0,121.0,
+2026-09-15,Brussels Course à pied,7.01,41.3,147.0,53.0
+2026-09-17,Sint-Lambrechts-Woluwe Course à pied,2.77,16.4,142.0,53.0
+2026-09-17,Sint-Lambrechts-Woluwe Course à pied,5.94,38.1,144.0,53.0
+2026-09-17,Sint-Lambrechts-Woluwe Course à pied,1.29,7.1,135.0,53.0
+2026-09-20,Nieuwpoort - Long Course Weekend Belgium (The Nieuwpoort Half M,21.11,100.9,174.0,52.0
+2026-09-27,Sint-Lambrechts-Woluwe Course à pied,5.31,33.9,125.0,
+2026-09-29,Sint-Lambrechts-Woluwe Course à pied,7.0,45.2,134.0,52.0
+2026-10-01,Sint-Lambrechts-Woluwe Course à pied,9.85,60.5,142.0,52.0
+2026-10-04,Sint-Lambrechts-Woluwe - Base,15.02,86.9,142.0,52.0
+2026-10-06,Brussels Course à pied,8.52,47.1,149.0,52.0
+2026-10-08,Sint-Lambrechts-Woluwe Course à pied,11.74,69.3,140.0,53.0
+2026-10-11,Sint-Lambrechts-Woluwe - Base,10.72,59.9,144.0,53.0
+2026-10-13,Brussels Course à pied,7.02,44.0,143.0,53.0
+2026-10-15,Sint-Lambrechts-Woluwe Course à pied,3.04,19.9,134.0,53.0
+2026-10-15,Sint-Lambrechts-Woluwe Course à pied,0.84,5.7,126.0,
+2026-10-15,Sint-Lambrechts-Woluwe Course à pied,1.6,6.0,143.0,53.0
+2026-10-18,Sint-Lambrechts-Woluwe - Base,11.51,62.4,148.0,53.0
+2026-10-20,Brussels Course à pied,5.94,34.8,140.0,53.0
+2026-10-24,Sint-Lambrechts-Woluwe - Sprint,9.12,51.0,142.0,53.0
+2026-10-27,Brussels - Tempo,7.26,36.5,159.0,53.0
+2026-10-29,Sint-Lambrechts-Woluwe Course à pied,3.02,19.7,140.0,53.0
+2026-10-29,Sint-Lambrechts-Woluwe Course à pied,4.59,30.3,166.0,
+2026-10-30,Sint-Lambrechts-Woluwe Course à pied,5.05,32.0,131.0,53.0
+2026-11-03,Brussels Course à pied,7.09,44.8,136.0,53.0
+2026-11-05,Sint-Lambrechts-Woluwe - Seuil,10.84,55.7,155.0,53.0
+2026-11-23,Sint-Lambrechts-Woluwe Course à pied,5.5,31.2,143.0,53.0
+2026-11-26,Sint-Lambrechts-Woluwe Course à pied,2.96,19.4,135.0,53.0
+2026-11-26,Sint-Lambrechts-Woluwe Course à pied,4.09,38.5,127.0,53.0
+2026-11-29,Sint-Lambrechts-Woluwe - Base,5.31,33.6,135.0,53.0
+2026-12-01,Brussels - VO2 max,8.76,45.2,153.0,53.0
